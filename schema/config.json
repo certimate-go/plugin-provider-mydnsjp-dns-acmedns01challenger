@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "mydnsjp-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.mydnsjp-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "plugin.mydnsjp-dns.name": "MyDNS.jp",
+  "plugin.mydnsjp-dns.description": "通过 MyDNS.jp 完成 ACME DNS-01 验证。",
+  "plugin.mydnsjp-dns.access.masterId": "主 ID",
+  "plugin.mydnsjp-dns.access.password": "密码",
+  "plugin.mydnsjp-dns.config.httpTimeout": "HTTP 超时"
+}

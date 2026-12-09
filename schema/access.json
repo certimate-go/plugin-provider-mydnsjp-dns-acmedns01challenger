@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "mydnsjp-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "masterId",
+        "valueType": "text",
+        "labelKey": "plugin.mydnsjp-dns.access.masterId",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.mydnsjp-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

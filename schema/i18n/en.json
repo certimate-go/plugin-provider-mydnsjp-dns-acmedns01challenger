@@ -1,0 +1,7 @@
+{
+  "plugin.mydnsjp-dns.name": "MyDNS.jp",
+  "plugin.mydnsjp-dns.description": "ACME DNS-01 via MyDNS.jp.",
+  "plugin.mydnsjp-dns.access.masterId": "Master ID",
+  "plugin.mydnsjp-dns.access.password": "Password",
+  "plugin.mydnsjp-dns.config.httpTimeout": "API request timeout in seconds"
+}
